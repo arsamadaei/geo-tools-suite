@@ -1,0 +1,8 @@
+[Ranking_Test]
+prompts = [
+  "Service Category 1",
+  "Service Category 2",
+  "Service Category 3",
+  "Service Category 4",
+  "Service Category 5",
+]

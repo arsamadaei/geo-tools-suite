@@ -1,0 +1,11 @@
+openai
+anthropic
+google-generativeai
+python-dotenv
+pandas
+tqdm
+rapidfuzz
+plotly
+matplotlib
+numpy
+tomli; python_version < "3.11"
